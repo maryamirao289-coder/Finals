@@ -1,0 +1,41 @@
+ready 934ms 1196x793 DPR 1.5
+A01
+A14
+A15
+A02 PDF "1 / 1 \n复变函数 \n必背公式 \n简单极点 \n"
+A02 raster PDF
+A02 DOCX
+A02 analyze
+A05 example
+A05 isolated
+A05 grade
+A06 level
+A07
+A07 restored
+A04
+A09 exam
+A10 restored
+A10 sealed
+A10 graded
+A16 dark
+A16 IME
+A13 one repair
+hot Ctrl+Alt+Q
+A09 targeted
+A09 smart
+A09 repeat
+A09 variant
+A04 draft reload
+A11 ok
+A13 native errors
+A08 image pending
+A12 inert
+A16 narrow 659
+docx 可用 2 
+pptx 可用 2 
+doc 可用 1 
+ppt 可用 2 
+ready 648ms 659x793 DPR 1.5
+A10 new process
+A10 offline auto submit
+PASS

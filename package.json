@@ -1,0 +1,26 @@
+{
+  "name": "finals",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "lib": "lib",
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "node --test tests/rules.test.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "jszip": "3.10.2",
+    "katex": "0.19.1",
+    "lucide": "1.91.0",
+    "pdfjs-dist": "4.10.38"
+  },
+  "devDependencies": {
+    "prettier": "3.10.3"
+  }
+}

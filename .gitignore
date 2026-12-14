@@ -1,0 +1,8 @@
+node_modules/
+lib/
+test-bin/
+release/
+*.user
+*.log
+*.db
+*.zip
